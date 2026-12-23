@@ -1,0 +1,722 @@
+{
+ "fixed_atoms_02040": {
+  "what": "FIXED_ATOMS LIST on one line of 2040 characters",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2040,
+  "unset_variable": false
+ },
+ "fixed_atoms_02040_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 404,
+  "unset_variable": false
+ },
+ "fixed_atoms_02040_range": {
+  "what": "the same list as 1..536",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "fixed_atoms_02047": {
+  "what": "FIXED_ATOMS LIST on one line of 2047 characters",
+  "atoms": 537,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2047,
+  "unset_variable": false
+ },
+ "fixed_atoms_02047_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 537,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 404,
+  "unset_variable": false
+ },
+ "fixed_atoms_02047_range": {
+  "what": "the same list as 1..537",
+  "atoms": 537,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "fixed_atoms_02048": {
+  "what": "FIXED_ATOMS LIST on one line of 2048 characters",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "fixed_atoms_02048_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 404,
+  "unset_variable": false
+ },
+ "fixed_atoms_02048_range": {
+  "what": "the same list as 1..538",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "fixed_atoms_02049": {
+  "what": "FIXED_ATOMS LIST on one line of 2049 characters",
+  "atoms": 538,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2049,
+  "unset_variable": false
+ },
+ "fixed_atoms_02049_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 404,
+  "unset_variable": false
+ },
+ "fixed_atoms_02049_range": {
+  "what": "the same list as 1..538",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "fixed_atoms_02696": {
+  "what": "FIXED_ATOMS LIST on one line of 2696 characters",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "fixed_atoms_02696_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 700,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 404,
+  "unset_variable": false
+ },
+ "fixed_atoms_02696_range": {
+  "what": "the same list as 1..700",
+  "atoms": 700,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "fixed_atoms_10000": {
+  "what": "FIXED_ATOMS LIST on one line of 10000 characters",
+  "atoms": 2220,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 10000,
+  "unset_variable": false
+ },
+ "fixed_atoms_10000_short_lines": {
+  "what": "the same list on lines of 100 atoms",
+  "atoms": 2220,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 504,
+  "unset_variable": false
+ },
+ "fixed_atoms_10000_range": {
+  "what": "the same list as 1..2220",
+  "atoms": 2220,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "external_potential_02040": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 2040 characters",
+  "atoms": 534,
+  "data_lost": false,
+  "measure": "external",
+  "longest_line": 2040,
+  "unset_variable": false
+ },
+ "temperature_region_02040": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 2040 characters",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "echo LIST",
+  "longest_line": 2040,
+  "unset_variable": false
+ },
+ "molecule_names_02040": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 2040 characters",
+  "atoms": 428,
+  "data_lost": false,
+  "measure": "echo MOLNAME",
+  "longest_line": 2040,
+  "unset_variable": false
+ },
+ "external_potential_02047": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 2047 characters",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "external",
+  "longest_line": 2047,
+  "unset_variable": false
+ },
+ "temperature_region_02047": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 2047 characters",
+  "atoms": 537,
+  "data_lost": false,
+  "measure": "echo LIST",
+  "longest_line": 2047,
+  "unset_variable": false
+ },
+ "molecule_names_02047": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 2047 characters",
+  "atoms": 429,
+  "data_lost": false,
+  "measure": "echo MOLNAME",
+  "longest_line": 2047,
+  "unset_variable": false
+ },
+ "external_potential_02048": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 2048 characters",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "external",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "temperature_region_02048": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 2048 characters",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "echo LIST",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "molecule_names_02048": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 2048 characters",
+  "atoms": 429,
+  "data_lost": false,
+  "measure": "echo MOLNAME",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "external_potential_02049": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 2049 characters",
+  "atoms": 536,
+  "data_lost": true,
+  "measure": "external",
+  "longest_line": 2049,
+  "unset_variable": false
+ },
+ "temperature_region_02049": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 2049 characters",
+  "atoms": 538,
+  "data_lost": true,
+  "measure": "echo LIST",
+  "longest_line": 2049,
+  "unset_variable": false
+ },
+ "molecule_names_02049": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 2049 characters",
+  "atoms": 430,
+  "data_lost": true,
+  "measure": "echo MOLNAME",
+  "longest_line": 2049,
+  "unset_variable": false
+ },
+ "external_potential_02696": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 2696 characters",
+  "atoms": 698,
+  "data_lost": true,
+  "measure": "external",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "temperature_region_02696": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 2696 characters",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "echo LIST",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "molecule_names_02696": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 2696 characters",
+  "atoms": 559,
+  "data_lost": true,
+  "measure": "echo MOLNAME",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "external_potential_10000": {
+  "what": "EXTERNAL_POTENTIAL ATOMS_LIST, line of 10000 characters",
+  "atoms": 2219,
+  "data_lost": true,
+  "measure": "external",
+  "longest_line": 10000,
+  "unset_variable": false
+ },
+ "temperature_region_10000": {
+  "what": "THERMAL_REGION DEFINE_REGION LIST, line of 10000 characters",
+  "atoms": 2220,
+  "data_lost": true,
+  "measure": "echo LIST",
+  "longest_line": 10000,
+  "unset_variable": false
+ },
+ "molecule_names_10000": {
+  "what": "FIXED_ATOMS MOLNAME (list of names), line of 10000 characters",
+  "atoms": 1850,
+  "data_lost": true,
+  "measure": "echo MOLNAME",
+  "longest_line": 10000,
+  "unset_variable": false
+ },
+ "comment_after_list": {
+  "what": "list of 1500 characters, then a comment of 3000 characters after !",
+  "atoms": 401,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4503,
+  "unset_variable": false
+ },
+ "comment_after_list_hash": {
+  "what": "the same with #",
+  "atoms": 401,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4503,
+  "unset_variable": false
+ },
+ "blanks_after_list": {
+  "what": "list of 1500 characters, then 3000 blanks",
+  "atoms": 401,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4500,
+  "unset_variable": false
+ },
+ "tabs_after_list": {
+  "what": "list of 1500 characters, then 3000 tabs",
+  "atoms": 401,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4500,
+  "unset_variable": false
+ },
+ "comment_line": {
+  "what": "a comment line of 6000 characters before the list",
+  "atoms": 401,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 6002,
+  "unset_variable": false
+ },
+ "comment_over_the_limit": {
+  "what": "list of 2040 characters, comment from character 2042 on",
+  "atoms": 536,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2058,
+  "unset_variable": false
+ },
+ "comment_right_after_limit": {
+  "what": "list of 2048 characters, ! is character 2049",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2065,
+  "unset_variable": false
+ },
+ "blank_then_comment": {
+  "what": "list of 2048 characters, 5 blanks, comment",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2070,
+  "unset_variable": false
+ },
+ "blank_at_the_limit": {
+  "what": "character 2048 is a blank, the list goes on at 2049",
+  "atoms": 542,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2067,
+  "unset_variable": false
+ },
+ "many_blanks_then_data": {
+  "what": "1000 blanks from character 2048 on, then the list goes on",
+  "atoms": 542,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 3066,
+  "unset_variable": false
+ },
+ "comment_after_too_long_list": {
+  "what": "list of 2696 characters and a comment",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2706,
+  "unset_variable": false
+ },
+ "exclamation_mark_in_quotes": {
+  "what": "names, the first one is \"A!1\" in quotes, 2800 characters",
+  "atoms": 600,
+  "data_lost": true,
+  "measure": "echo MOLNAME",
+  "longest_line": 2902,
+  "unset_variable": false
+ },
+ "continuation": {
+  "what": "700 atoms on 7 lines that end with a backslash",
+  "atoms": 700,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 406,
+  "unset_variable": false
+ },
+ "continuation_long_first_part": {
+  "what": "first part of 2696 characters, second part after a backslash",
+  "atoms": 800,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2698,
+  "unset_variable": false
+ },
+ "continuation_long_second_part": {
+  "what": "second part longer than the limit",
+  "atoms": 1300,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 5100,
+  "unset_variable": false
+ },
+ "continuation_beyond_limit": {
+  "what": "the backslash is character 2050",
+  "atoms": 586,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2050,
+  "unset_variable": false
+ },
+ "variables_short_enough": {
+  "what": "two variables, the line has 1500 characters with their values",
+  "atoms": 400,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 810,
+  "unset_variable": false
+ },
+ "variables_short_enough_dollar": {
+  "what": "the same with $PART1 $PART2",
+  "atoms": 400,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 810,
+  "unset_variable": false
+ },
+ "variables_beyond_limit": {
+  "what": "four variables, the line has 3000 characters with their values",
+  "atoms": 800,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 810,
+  "unset_variable": false
+ },
+ "variables_beyond_limit_dollar": {
+  "what": "the same with $PART1 ...",
+  "atoms": 800,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 810,
+  "unset_variable": false
+ },
+ "variables_beyond_limit_in_comment": {
+  "what": "the variables that do not fit are in the comment",
+  "atoms": 400,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 810,
+  "unset_variable": false
+ },
+ "variable_value_too_long": {
+  "what": "@SET with a list of 1500 characters (limit of a variable: 1024)",
+  "atoms": 402,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 1508,
+  "unset_variable": false
+ },
+ "variable_value_with_comment": {
+  "what": "@SET with 700 characters and a comment of 600 characters",
+  "atoms": 200,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1303,
+  "unset_variable": false
+ },
+ "include_too_long": {
+  "what": "the line of 2696 characters is in an included file",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "include_comment": {
+  "what": "the included file has a list of 1500 characters and a long comment",
+  "atoms": 402,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4507,
+  "unset_variable": false
+ },
+ "skipped_by_if": {
+  "what": "the line of 2696 characters is in an @IF block that is skipped",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "windows_line_ends": {
+  "what": "2048 characters, Windows line ends",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "windows_line_ends_too_long": {
+  "what": "2696 characters, Windows line ends",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "last_line_without_line_end": {
+  "what": "comment of 3000 characters as last line, no line end",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 3002,
+  "unset_variable": false
+ },
+ "coordinates_with_comments": {
+  "what": "coordinates in the input, every 100th line with a comment of 3000 characters",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 3035,
+  "unset_variable": false
+ },
+ "xyz_file": {
+  "what": "coordinates in an xyz file",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": false
+ },
+ "xyz_file_long_comment": {
+  "what": "xyz file, comment line of 5000 characters",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 4995,
+  "unset_variable": false
+ },
+ "xyz_file_long_atom_lines": {
+  "what": "xyz file, every 100th atom line has 3000 characters of further text",
+  "atoms": 100,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 3003,
+  "unset_variable": false
+ },
+ "restart_file_too_long": {
+  "what": "EXT_RESTART reads an input file with a list of 2696 characters",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "restart_file_short_lines": {
+  "what": "EXT_RESTART reads an input file without long lines",
+  "atoms": 700,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 36,
+  "unset_variable": false
+ },
+ "variables_line_02047": {
+  "what": "the line has 2047 characters with the values of three variables",
+  "atoms": 537,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 806,
+  "unset_variable": false
+ },
+ "variables_line_02048": {
+  "what": "the line has 2048 characters with the values of three variables",
+  "atoms": 538,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 806,
+  "unset_variable": false
+ },
+ "variables_line_02049": {
+  "what": "the line has 2049 characters with the values of three variables",
+  "atoms": 538,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 806,
+  "unset_variable": false
+ },
+ "set_01023": {
+  "what": "1023 characters after @SET (limit 1024)",
+  "atoms": 281,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1027,
+  "unset_variable": false
+ },
+ "set_01024": {
+  "what": "1024 characters after @SET (limit 1024)",
+  "atoms": 282,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1028,
+  "unset_variable": false
+ },
+ "set_01025": {
+  "what": "1025 characters after @SET (limit 1024)",
+  "atoms": 282,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 1029,
+  "unset_variable": false
+ },
+ "variable_at_the_limit_in_comment": {
+  "what": "a variable in the comment that ends at character 2048 and is moved over the limit by the variable before it",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2048,
+  "unset_variable": false
+ },
+ "variables_too_long_for_a_moment": {
+  "what": "the line is longer than the limit until the variable with the long name is replaced by its short value",
+  "atoms": 501,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1808,
+  "unset_variable": false
+ },
+ "default_value_beyond_limit": {
+  "what": "a variable that is not set and gets its default value beyond the limit",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 1524,
+  "unset_variable": false
+ },
+ "last_line_too_long_without_line_end": {
+  "what": "list of 2696 characters in an included file without a line end",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2696,
+  "unset_variable": false
+ },
+ "indented_line": {
+  "what": "60 blanks before the list, 2751 characters",
+  "atoms": 700,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 2756,
+  "unset_variable": false
+ },
+ "unset_variable_in_comment": {
+  "what": "a variable that is not set in the comment: CP2K has to stop",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": true
+ },
+ "unset_variable_in_comment_beyond_1024": {
+  "what": "the same, from character 1026 on",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1035,
+  "unset_variable": false
+ },
+ "variable_in_comment_cut": {
+  "what": "the closing bracket of a variable in the comment is character 2049",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2049,
+  "unset_variable": false
+ },
+ "variable_in_comment_cut_after_bracket": {
+  "what": "${ of a variable in the comment are characters 2047 and 2048",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 2050,
+  "unset_variable": false
+ },
+ "variable_with_its_own_name_in_comment_bracket": {
+  "what": "@SET ALL 1..10 ! ${ALL}: the variable is not set yet, CP2K has to stop",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": true
+ },
+ "variable_with_its_own_name_in_comment_dollar": {
+  "what": "@SET ALL 1..10 ! $ALL: the variable is not set yet, CP2K has to stop",
+  "atoms": 10,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 32,
+  "unset_variable": true
+ },
+ "comment_character_as_default_value": {
+  "what": "the default value # of a variable is a comment character, the list goes on behind it",
+  "atoms": 350,
+  "data_lost": false,
+  "measure": "fixed",
+  "longest_line": 1306,
+  "unset_variable": false
+ },
+ "limit_of_blanks_then_data": {
+  "what": "blanks from character 12 to 4096, then one more atom",
+  "atoms": 101,
+  "data_lost": true,
+  "measure": "fixed",
+  "longest_line": 4099,
+  "unset_variable": false
+ }
+}
